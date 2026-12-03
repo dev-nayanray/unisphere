@@ -217,7 +217,7 @@ The work is split into a **core release**, delivered within the semester, and **
 Department of Computer Science and Engineering, Northern University of Business and Technology, Khulna
 
 - GitHub: [dev-nayanray](https://github.com/dev-nayanray)
-- Portfolio: [dev-nayanray.github.io](https://nayanray.com/)
+- Portfolio: [nayanray.com](https://nayanray.com/)
 
 ## Future Work
 
